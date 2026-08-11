@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Manutenção de Usuários</title>
+</head>
+<body>
+
+<h2>MANUTENÇÃO DE USUÁRIOS DO SISTEMA INTERNO</h2>
+
+<form>
+
+<label for="login">Login:</label>
+<input type="text" id="login">
+
+<br><br>
+
+<label for="senha">Senha:</label>
+<input type="password" id="senha">
+
+<br><br>
+
+<label for="status">Status:</label>
+<select id="status">
+    <option>Ativo</option>
+    <option>Inativo</option>
+</select>
+
+<br><br>
+
+<label>Tipo:</label>
+<input type="radio" name="tipo" id="tecnico">
+<label for="tecnico">Técnico</label>
+<input type="radio" name="tipo" id="professor">
+<label for="professor">Professor</label>
+<input type="radio" name="tipo" id="aluno">
+<label for="aluno">Aluno</label>
+
+<br><br>
+
+<label for="data">Data de Criação:</label>
+<input type="date" id="data">
+
+<br><br>
+
+<label>Perfil:</label>
+<input type="radio" name="perfil" id="convidado">
+<label for="convidado">Convidado</label>
+<input type="radio" name="perfil" id="admin">
+<label for="admin">Administrador</label>
+
+<br><br>
+
+<label for="obs">Observações:</label><br>
+<textarea id="obs" rows="4" cols="35"></textarea>
+
+<br><br>
+
+<label>Módulos:</label><br>
+<input type="checkbox" id="compras">
+<label for="compras">Compras</label>
+
+<input type="checkbox" id="biblioteca">
+<label for="biblioteca">Biblioteca</label>
+
+<input type="checkbox" id="academico">
+<label for="academico">Acadêmico</label>
+
+<br>
+
+<input type="checkbox" id="documentacao">
+<label for="documentacao">Documentação</label>
+
+<input type="checkbox" id="rh">
+<label for="rh">Recursos Humanos</label>
+
+<br><br>
+
+<input type="submit" value="Cadastrar">
+<input type="reset" value="Excluir">
+
+</form>
+    <a href="pagina1.html">Ir para a página 1</a>
+    <a href="pagina3.html">Ir para a página 3</a>
+</body>
+</html>
